@@ -15,9 +15,10 @@ export async function generateStaticParams() {
 export async function generateMetadata({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
-  const project = await getPortfolioProjectBySlug(params.slug);
+  const { slug } = await params;
+  const project = await getPortfolioProjectBySlug(slug);
   if (!project) return {};
   return {
     title: `${project.title} | Portfolio`,
@@ -33,9 +34,10 @@ export async function generateMetadata({
 export default async function PortfolioProjectPage({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }) {
-  const project = await getPortfolioProjectBySlug(params.slug);
+  const { slug } = await params;
+  const project = await getPortfolioProjectBySlug(slug);
   if (!project) notFound();
 
   // Find adjacent project for easy navigation
