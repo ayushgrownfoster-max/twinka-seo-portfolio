@@ -65,7 +65,7 @@ export default async function PortfolioProjectPage({
                 <span>{project.year}</span>
                 <span className="h-1 w-1 rounded-full bg-ink/20" />
                 <span>
-                  {project.category === "performance" ? "Performance Ads" : project.category === "seo-search" ? "SEO & Search" : "B2B Outreach"}
+                  {project.category === "performance" ? "Technical & SaaS SEO" : project.category === "seo-search" ? "AEO & AI Search" : "Local & Content SEO"}
                 </span>
               </div>
 

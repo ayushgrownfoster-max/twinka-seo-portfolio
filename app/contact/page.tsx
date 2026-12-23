@@ -5,7 +5,7 @@ import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact | Twinka Singhal",
-  description: "Start a project or book a lead generation consultation with Twinka Singhal.",
+  description: "Request an SEO audit or book an organic growth consultation with Twinka Singhal.",
 };
 
 // Studio workspace images with verified Unsplash URLs
@@ -125,18 +125,18 @@ export default function ContactPage() {
           <div className="lg:col-span-5 flex flex-col justify-between space-y-10">
             <div>
               <span className="inline-block mb-4 text-xs font-semibold uppercase tracking-widest text-ink/50">
-                Digital Marketing Consultation
+                SEO Consultation
               </span>
 
               <RevealText
                 as="h1"
-                lines={["Ready to scale", "your brand with", "digital marketing?"]}
+                lines={["Ready to scale", "your brand with", "organic search?"]}
                 className="font-display text-display-lg text-balance leading-tight text-ink"
               />
 
               <p className="mt-6 max-w-md text-base md:text-lg text-ink/70 leading-relaxed">
-                Tell me about your growth targets and current customer acquisition channels.
-                I&apos;ll provide an actionable performance audit and growth roadmap, not a template pitch.
+                Tell me about your organic growth targets and current website.
+                I&apos;ll provide an actionable technical SEO audit and 90-day search roadmap, not a template pitch.
               </p>
             </div>
 

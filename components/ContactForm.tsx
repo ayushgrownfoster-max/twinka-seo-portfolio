@@ -3,16 +3,16 @@
 import { useState, type FormEvent } from "react";
 
 const SERVICES = [
-  "Google Ads",
-  "Meta Ads (Facebook & Instagram)",
-  "LinkedIn Ads",
-  "YouTube Ads",
-  "TikTok Ads",
-  "X (Twitter) Ads",
-  "Full-Funnel Performance Marketing",
-  "OTP-Verified Lead Generation",
+  "Technical SEO Audit & Fixes",
+  "On-Page & Content SEO",
+  "Local SEO & Google Business Profile",
+  "AEO & GEO (AI Search Visibility)",
+  "Link Building & Digital PR",
+  "E-Commerce & SaaS SEO",
+  "International & Multi-Region SEO",
+  "Full-Stack SEO Retainer",
 ];
-const BUDGETS = ["Under ₹2L / mo", "₹2L – ₹5L / mo", "₹5L – ₹10L / mo", "₹10L+ / mo"];
+const BUDGETS = ["Under ₹50K / mo", "₹50K – ₹1.5L / mo", "₹1.5L – ₹3L / mo", "₹3L+ / mo"];
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -78,7 +78,7 @@ export default function ContactForm() {
         </button>
         {status === "error" && (
           <p className="mt-3 text-sm text-red-600">
-            Something went wrong — please try again or email hello@grownfoster.com.
+            Something went wrong — please try again or email twinkasinghal8@gmail.com.
           </p>
         )}
       </div>

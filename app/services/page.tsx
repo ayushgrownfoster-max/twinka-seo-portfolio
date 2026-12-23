@@ -3,8 +3,8 @@ import ServiceList from "@/components/ServiceList";
 import RevealText from "@/components/RevealText";
 
 export const metadata = {
-  title: "Performance Marketing Services | Twinka Singhal",
-  description: "Full-funnel performance marketing across Google, Meta, LinkedIn, X (Twitter), TikTok, and YouTube Ads—built for OTP-verified leads and high ROAS.",
+  title: "SEO Services | Twinka Singhal",
+  description: "Full-stack SEO services across Technical SEO, On-Page SEO, Local SEO, Content Clusters, Link Building, and AI Search Visibility (AEO & GEO).",
 };
 
 export default async function ServicesPage() {
@@ -16,15 +16,15 @@ export default async function ServicesPage() {
         {/* Header */}
         <div className="mb-20 md:mb-32 max-w-3xl">
           <span className="mb-3 block text-xs font-semibold uppercase tracking-[0.2em] text-ink/50">
-            PERFORMANCE MARKETING SERVICES
+            SEO &amp; ORGANIC GROWTH SERVICES
           </span>
           <RevealText
             as="h1"
-            lines={["All-platform paid ads", "built to scale ROAS"]}
+            lines={["Full-stack SEO", "built to rank & convert"]}
             className="font-display text-5xl md:text-7xl lg:text-8xl text-ink uppercase tracking-tight"
           />
           <p className="mt-8 text-lg text-ink/70">
-            Performance marketing across Google, Meta, LinkedIn, X (Twitter), TikTok, and YouTube Ads—engineered for measurable ROAS and OTP-verified leads.
+            Technical SEO, On-Page &amp; Content Clusters, Local SEO, Link Building, and AEO/GEO—engineered for compounding organic traffic and AI search citations.
           </p>
         </div>
 

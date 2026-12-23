@@ -6,9 +6,9 @@ import { getCaseStudies } from "@/lib/wordpress";
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Case Studies | Twinka Singhal",
+  title: "SEO Case Studies | Twinka Singhal",
   description:
-    "Verified digital marketing case studies across performance marketing, SEO, Meta & Google ads, and B2B growth.",
+    "Verified SEO case studies across technical SEO, local 3-pack rankings, content clusters, and AI search visibility (AEO/GEO).",
 };
 
 export default async function WorkPage() {
@@ -19,11 +19,11 @@ export default async function WorkPage() {
       <div className="mx-auto max-w-site">
         <RevealText
           as="h1"
-          lines={["Digital marketing work", "that made an impact."]}
+          lines={["SEO work that", "made an impact."]}
           className="font-display text-display-lg text-balance"
         />
         <p className="mt-8 max-w-lg text-lg text-ink/60">
-          Every project below represents verified performance data, real revenue growth, and scalable marketing funnels built for ambitious brands.
+          Every project below represents verified organic traffic growth, Page 1 rankings, and compounding search visibility built for ambitious brands.
         </p>
 
         <div className="mt-16">

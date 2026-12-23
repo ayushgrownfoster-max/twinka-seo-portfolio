@@ -13,9 +13,9 @@ interface PortfolioShowcaseProps {
 }
 
 const CATEGORIES = [
-  { id: "performance", label: "Paid Ads & Performance" },
-  { id: "seo-search", label: "SEO & Search Visibility" },
-  { id: "b2b-outreach", label: "B2B Outreach & Lead Gen" },
+  { id: "performance", label: "Technical & SaaS SEO" },
+  { id: "seo-search", label: "AEO & AI Search" },
+  { id: "b2b-outreach", label: "Local & Content SEO" },
 ] as const;
 
 export default function PortfolioShowcase({ projects }: PortfolioShowcaseProps) {
@@ -65,7 +65,7 @@ export default function PortfolioShowcase({ projects }: PortfolioShowcaseProps) 
       <div className="mx-auto max-w-site">
         {/* Section Header */}
         <div className="flex flex-wrap items-end justify-between gap-6 mb-16">
-          <SectionHeading eyebrow="Portfolio" lines={["Campaigns &", "Growth Outcomes"]} />
+          <SectionHeading eyebrow="SEO Portfolio" lines={["Rankings &", "Organic Outcomes"]} />
           <Link
             href="/portfolio"
             className="text-sm font-medium underline decoration-ink/30 underline-offset-4 hover:decoration-ink transition-all"

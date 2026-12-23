@@ -6,9 +6,9 @@ import { getPortfolioProjects } from "@/lib/wordpress";
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "Portfolio",
+  title: "SEO Portfolio",
   description:
-    "Explore our digital marketing campaigns, high-ROAS paid ad scaling, SEO & AI search visibility, and B2B lead generation systems.",
+    "Explore SEO case studies spanning technical SEO, content & AEO/GEO AI search visibility, and local 3-pack growth.",
 };
 
 export default async function PortfolioPage() {
@@ -19,12 +19,12 @@ export default async function PortfolioPage() {
       <div className="mx-auto max-w-site">
         <RevealText
           as="h1"
-          lines={["Campaigns built to convert.", "Strategies made to scale."]}
+          lines={["SEO built to rank.", "Content made to convert."]}
           className="font-display text-display-lg text-balance"
         />
         <p className="mt-8 max-w-lg text-lg text-ink/60">
-          A curated selection of verified client campaigns spanning high-ROAS paid ads, 
-          organic SEO &amp; AI search visibility, and systematic B2B lead acquisition.
+          A curated selection of verified SEO campaigns spanning technical site architecture, 
+          AI search visibility (AEO/GEO), and local search dominance.
         </p>
 
         <div className="mt-16">

@@ -12,10 +12,10 @@ interface PortfolioGridProps {
 }
 
 const CATEGORY_FILTERS = [
-  { id: "all", label: "All Campaigns" },
-  { id: "performance", label: "Paid Ads & Performance" },
-  { id: "seo-search", label: "SEO & Search Visibility" },
-  { id: "b2b-outreach", label: "B2B Outreach & Lead Gen" },
+  { id: "all", label: "All SEO Projects" },
+  { id: "performance", label: "Technical & SaaS SEO" },
+  { id: "seo-search", label: "AEO & AI Search" },
+  { id: "b2b-outreach", label: "Local & Content SEO" },
 ] as const;
 
 export default function PortfolioGrid({ projects }: PortfolioGridProps) {
@@ -103,7 +103,7 @@ export default function PortfolioGrid({ projects }: PortfolioGridProps) {
                 <div className="mt-4 space-y-1">
                   <div className="flex items-center gap-3">
                     <span className="text-[10px] font-bold uppercase tracking-widest text-ink/40">
-                      {project.category === "performance" ? "Performance Ads" : project.category === "seo-search" ? "SEO & Search" : "B2B Outreach"}
+                      {project.category === "performance" ? "Technical & SaaS SEO" : project.category === "seo-search" ? "AEO & AI Search" : "Local & Content SEO"}
                     </span>
                     <span className="h-1 w-1 rounded-full bg-ink/20" />
                     <span className="text-[10px] font-semibold text-ink/40">{project.year}</span>

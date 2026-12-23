@@ -141,10 +141,10 @@ export async function getPortfolioProjectsByCategory(category: "performance" | "
 
 export async function getSiteStats(): Promise<SiteStat[]> {
   return [
-    { value: "5.2X", label: "Peak Blended ROAS" },
-    { value: "95%+", label: "OTP-Verified Lead Quality" },
-    { value: "1,200+", label: "Monthly D2C Orders Scaled" },
-    { value: "14+", label: "Performance Ad Verticals" },
+    { value: "187K+", label: "Monthly Organic Visitors Scaled" },
+    { value: "777+", label: "AI Search Citations Won" },
+    { value: "180%", label: "Local Clinic Booking Growth" },
+    { value: "14+", label: "SEO & Search Verticals" },
   ];
 }
 
@@ -497,14 +497,14 @@ const PLACEHOLDER_CASE_STUDIES: CaseStudy[] = [
 ];
 
 const PLACEHOLDER_SERVICES: Service[] = [
-  { number: "01", title: "Google Ads", description: "High-intent Search, Google Shopping, Display, and Performance Max campaigns capturing buyers ready to convert." },
-  { number: "02", title: "Meta Ads (Facebook & Instagram)", description: "Full-funnel Meta Advantage+, Catalog, Story, and Click-to-WhatsApp ad campaigns engineered for low CPA and high ROAS." },
-  { number: "03", title: "LinkedIn Ads", description: "Account-based Sponsored Content, Lead Gen Forms, and InMail targeting B2B decision-makers by role, industry, and company size." },
-  { number: "04", title: "YouTube Ads", description: "Direct-response in-stream video and YouTube Shorts campaigns engineered to build demand and drive trackable conversions." },
-  { number: "05", title: "TikTok Ads", description: "High-velocity UGC creative testing, Spark Ads, and conversion campaigns built to scale D2C and consumer brands." },
-  { number: "06", title: "X (Twitter) Ads", description: "Real-time promoted posts, product launch bursts, and interest-targeted campaigns for SaaS, fintech, and high-growth brands." },
-  { number: "07", title: "OTP-Verified Lead Generation", description: "Two-step SMS OTP verification integrated into ad forms to eliminate fake leads and deliver 95%+ verified buyers." },
-  { number: "08", title: "Conversion Tracking & Attribution", description: "Server-side CAPI, GA4, Google Ads offline conversion tracking, and transparent multi-platform ROAS dashboards." },
+  { number: "01", title: "Technical SEO", description: "Crawl budget optimization, Core Web Vitals, log-file analysis, indexation cleanup, and Schema.org structured data." },
+  { number: "02", title: "On-Page SEO", description: "Search-intent mapping, semantic heading hierarchies, metadata optimization, and internal linking systems that lift rankings." },
+  { number: "03", title: "Local SEO", description: "Google Business Profile optimization, NAP citation cleanup, geo-targeted landing pages, and review velocity workflows." },
+  { number: "04", title: "Content SEO", description: "Bottom-of-funnel comparison pages, pillar-cluster hubs, and answer-first editorial content engineered to convert." },
+  { number: "05", title: "AEO & GEO", description: "Entity-rich optimization and structured definitions built to win citations in AI Overviews, ChatGPT, Perplexity, and Gemini." },
+  { number: "06", title: "Link Building", description: "White-hat digital PR, contextual editorial backlinks, competitor link-gap outreach, and domain authority growth." },
+  { number: "07", title: "Google Business Profile", description: "Category architecture, service listings, post cadence, and Local 3-Pack ranking systems for multi-location brands." },
+  { number: "08", title: "SEO, AEO & GEO", description: "End-to-end Search Console, GA4 organic attribution, Looker Studio dashboards, and AI citation tracking." },
 ];
 
 const PLACEHOLDER_CLIENTS: Client[] = [
@@ -523,16 +523,16 @@ const PLACEHOLDER_TESTIMONIALS: Testimonial[] = [
     company: "ThoughtSpot",
   },
   {
-    quote: "Integrating OTP verification into our real estate ads solved our fake lead issue overnight. Lead quality jumped to 95% verified buyers.",
-    name: "Senior Sales Director",
-    designation: "Acquisition Head",
-    company: "NCR Real Estate Developer",
+    quote: "Our technical SEO and BOFU content cluster overhaul scaled us to 39,000+ monthly organic visitors and 777+ AI-cited pages in a competitive SaaS category.",
+    name: "Growth Lead",
+    designation: "Head of Growth",
+    company: "Numeric",
   },
   {
-    quote: "A single targeted email nurture campaign with the $4,000 tuition offer brought 6 high-value families back for campus tours within weeks.",
-    name: "School Director",
-    designation: "Owner",
-    company: "Primrose School of Rockland, MA",
+    quote: "Cleaning up our local citations and optimizing Google Business Profile put our clinic into the Local 3-Pack and grew organic bookings by 180%.",
+    name: "Clinic Founder",
+    designation: "Lead Dentist",
+    company: "Dr. Ankur Dental Clinic",
   },
 ];
 
@@ -576,15 +576,15 @@ const PLACEHOLDER_INSIGHTS: Insight[] = [
 ];
 
 export const PLACEHOLDER_PORTFOLIO: PortfolioProject[] = [
-  // --- PERFORMANCE MARKETING & PAID ADS ---
+  // --- TECHNICAL & SAAS SEO ---
   {
-    slug: "thoughtspot-demand-gen",
-    title: "ThoughtSpot Scaled Search & Demand Gen",
+    slug: "thoughtspot-technical-seo",
+    title: "ThoughtSpot Enterprise Technical SEO & Taxonomy",
     category: "performance",
-    description: "Multi-channel Google Search and LinkedIn Ads scaling enterprise AI analytics trials across global markets.",
-    longDescription: "Scaled B2B SaaS trial registrations by capturing high-intent enterprise search queries and deploying account-based LinkedIn sponsored content to VP and C-level data executives. We restructured account bidding to optimize for pipeline value rather than raw clicks.",
-    tags: ["Google Ads", "LinkedIn Ads", "Demand Gen"],
-    techStack: ["Google Ads", "LinkedIn Campaign Manager", "Google Analytics 4", "Looker Studio", "HubSpot"],
+    description: "Enterprise technical SEO, structured hub pages, and Schema.org architecture driving 187K+ monthly organic visitors.",
+    longDescription: "Re-architected content taxonomy, resolved crawl-budget waste, implemented Schema.org semantic data graphs, and built internal link hubs across core AI analytics product and solution clusters.",
+    tags: ["Technical SEO", "Site Architecture", "Schema.org"],
+    techStack: ["Google Search Console", "Semrush", "Ahrefs", "Schema.org", "Screaming Frog"],
     client: "ThoughtSpot",
     year: 2026,
     thumbnail: img("photo-1551288049-bebda4e38f71"),
@@ -594,37 +594,17 @@ export const PLACEHOLDER_PORTFOLIO: PortfolioProject[] = [
       img("photo-1504868584819-f8e8b4b6d7e3")
     ],
     liveUrl: "https://www.thoughtspot.com",
-    challenge: "High customer acquisition costs and low sales-accepted lead rates from broad-match keyword campaigns.",
-    solution: "Implemented exact-match intent clusters, offline conversion tracking via Google Ads API, and tailored audience exclusion lists to filter non-commercial traffic."
+    challenge: "Fragmented URL taxonomy and low organic footprint for emerging enterprise AI analytics search terms.",
+    solution: "Built semantic topic clusters, consolidated duplicate intent pages, and restructured internal link equity across priority commercial hubs."
   },
   {
-    slug: "ncr-real-estate-lead-engine",
-    title: "NCR Real Estate OTP-Verified Lead Engine",
+    slug: "aura-living-ecommerce-seo",
+    title: "Aura Living E-Commerce Collection & Schema SEO",
     category: "performance",
-    description: "High-intent Meta and Google ad funnels integrated with SMS OTP verification to eliminate fake leads and boost site visits.",
-    longDescription: "High-ticket luxury residential property acquisition campaigns across Delhi NCR. Integrated real-time phone verification directly into instant lead forms and campaign landing pages, filtering out junk submissions before they hit the sales CRM.",
-    tags: ["Meta Ads", "Lead Generation", "OTP Verification"],
-    techStack: ["Meta Ads Manager", "Google Ads", "Twilio OTP", "Zapier", "Salesforce"],
-    client: "NCR Real Estate Developer",
-    year: 2025,
-    thumbnail: img("photo-1560518883-ce09059eeffa"),
-    screenshots: [
-      img("photo-1560518883-ce09059eeffa"),
-      img("photo-1600585154340-be6161a56a0c"),
-      img("photo-1600607687939-ce8a6c25118c")
-    ],
-    liveUrl: "https://ads.google.com",
-    challenge: "Massive volume of invalid phone numbers and uncontactable leads that were draining sales team bandwidth.",
-    solution: "Designed a two-step OTP verification flow ensuring only buyers with verified mobile numbers could schedule property site visits, cutting fake leads by 95%+."
-  },
-  {
-    slug: "aura-living-roas-scaling",
-    title: "Aura Living E-commerce ROAS Scaling",
-    category: "performance",
-    description: "Google Shopping & Performance Max campaigns with Meta Advantage+ creatives delivering 4.5x blended ROAS.",
-    longDescription: "Scaled quarterly revenue by 180% for a luxury home and lifestyle brand through automated product feed optimization, high-converting video reels, and segmented dynamic remarketing for abandoned cart shoppers.",
-    tags: ["E-commerce", "Performance Max", "Meta Advantage+"],
-    techStack: ["Google Merchant Center", "Performance Max", "Meta Ads", "Google Analytics 4", "Klaviyo"],
+    description: "Faceted navigation cleanup, Product schema, and collection-page SEO scaling non-brand organic traffic by +165%.",
+    longDescription: "Eliminated duplicate faceted parameter indexation, optimized collection-level copy and metadata, and deployed rich Product & Review schema across high-margin home decor categories.",
+    tags: ["E-Commerce SEO", "Technical SEO", "Core Web Vitals"],
+    techStack: ["Google Search Console", "Screaming Frog", "Ahrefs", "Schema.org", "Google Analytics 4"],
     client: "Aura Living Goods",
     year: 2026,
     thumbnail: img("photo-1441984904996-e0b6ba687e04"),
@@ -633,18 +613,38 @@ export const PLACEHOLDER_PORTFOLIO: PortfolioProject[] = [
       img("photo-1441986300917-64674bd600d8"),
       img("photo-1472851294608-062f824d29cc")
     ],
-    liveUrl: "https://business.facebook.com",
-    challenge: "Rising acquisition costs and creative fatigue across standard catalog ads during peak retail seasons.",
-    solution: "Rebuilt the Google Merchant feed with optimized custom titles, deployed user-generated lifestyle video ads, and set up tiered ROAS bidding targets."
+    liveUrl: "https://search.google.com/search-console",
+    challenge: "Index bloat from filter URLs and under-optimized category pages losing non-brand shopping queries.",
+    solution: "Implemented canonical rules, robots directives, and intent-rich collection hubs that lifted non-brand organic clicks by 165%."
   },
-  // --- SEO, AEO & SEARCH VISIBILITY ---
+  {
+    slug: "urbanest-organic-search-relaunch",
+    title: "Urbanest Real Estate Organic Search Relaunch",
+    category: "performance",
+    description: "High-intent property search architecture and editorial landing pages driving +193% organic traffic growth.",
+    longDescription: "Rebuilt property location pages around buyer-ready search intent, added FAQ and Residence schema, and strengthened internal linking from neighborhood guides to project pages.",
+    tags: ["On-Page SEO", "Real Estate SEO", "Content Architecture"],
+    techStack: ["Google Search Console", "Semrush", "Google Analytics 4", "Schema.org", "Looker Studio"],
+    client: "Urbanest",
+    year: 2025,
+    thumbnail: img("photo-1560518883-ce09059eeffa"),
+    screenshots: [
+      img("photo-1560518883-ce09059eeffa"),
+      img("photo-1600585154340-be6161a56a0c"),
+      img("photo-1600607687939-ce8a6c25118c")
+    ],
+    liveUrl: "https://search.google.com/search-console",
+    challenge: "Thin project pages failing to rank for competitive neighborhood and ready-to-move buyer queries.",
+    solution: "Created structured location hubs with transparent project milestones and local buyer FAQs, lifting organic growth by 193%."
+  },
+  // --- AEO & AI SEARCH VISIBILITY ---
   {
     slug: "thoughtspot-ai-seo",
     title: "ThoughtSpot AI Search & Organic Authority",
     category: "seo-search",
-    description: "Enterprise technical SEO, structured hub pages, and AEO optimization driving 187K+ monthly organic visitors.",
-    longDescription: "Re-architected content taxonomy, implemented Schema.org semantic data graphs, and produced answer-first content engineered to be indexed and cited by Google AI Overviews, Perplexity, ChatGPT, and Gemini.",
-    tags: ["Technical SEO", "AEO & GEO", "Organic Traffic"],
+    description: "Enterprise AEO & GEO optimization driving 187K+ monthly organic visitors and AI answer engine citations.",
+    longDescription: "Produced answer-first content, entity definitions, and structured Schema.org graphs engineered to be indexed and cited by Google AI Overviews, Perplexity, ChatGPT, and Gemini.",
+    tags: ["AEO & GEO", "AI Search Citations", "Entity SEO"],
     techStack: ["Google Search Console", "Semrush", "Ahrefs", "Schema.org", "Screaming Frog"],
     client: "ThoughtSpot",
     year: 2026,
@@ -654,17 +654,17 @@ export const PLACEHOLDER_PORTFOLIO: PortfolioProject[] = [
       img("photo-1616469829581-73993eb86b02"),
       img("photo-1599658880436-c61792e70672")
     ],
-    liveUrl: "https://search.google.com/search-console",
-    challenge: "Low organic footprint for emerging AI analytics keywords and minimal presence in AI answer engine citations.",
-    solution: "Built semantic topic clusters, restructured internal link equity, and added entity-rich definitions optimized for zero-click and AI search citations."
+    liveUrl: "https://www.thoughtspot.com",
+    challenge: "Minimal brand presence in zero-click AI Overviews and LLM answer engine citations for BI & analytics queries.",
+    solution: "Built entity-rich glossaries, concise answer blocks, and structured comparison tables that secured consistent AI search citations."
   },
   {
     slug: "numeric-accounting-seo",
     title: "Numeric Accounting AI Visibility Engine",
     category: "seo-search",
-    description: "B2B SaaS search visibility strategy resulting in 39,000+ monthly organic visitors and 770+ AI engine citations.",
-    longDescription: "Developed targeted technical accounting guides and workflow templates that captured high-intent finance leaders searching for automated month-end close software.",
-    tags: ["Content SEO", "SaaS Growth", "AEO"],
+    description: "B2B SaaS search visibility strategy resulting in 39,000+ monthly organic visitors and 777+ AI-cited pages.",
+    longDescription: "Developed targeted technical accounting guides, close-checklist templates, and comparison pages that captured finance leaders searching for automated month-end close software.",
+    tags: ["Content SEO", "SaaS Growth", "AEO & GEO"],
     techStack: ["Semrush", "Google Analytics 4", "SurferSEO", "Ahrefs", "Google Search Console"],
     client: "Numeric",
     year: 2025,
@@ -676,16 +676,37 @@ export const PLACEHOLDER_PORTFOLIO: PortfolioProject[] = [
     ],
     liveUrl: "https://www.numeric.io",
     challenge: "Competing with incumbent legacy accounting portals that held top rankings for generic search terms.",
-    solution: "Focused on high-intent bottom-of-funnel comparison terms and structured data schemas that won 777 AI-cited pages."
+    solution: "Focused on high-intent bottom-of-funnel comparison terms and structured data schemas that won 777+ AI-cited pages."
   },
+  {
+    slug: "planora-bofu-content-seo",
+    title: "Planora BIM Viewer BOFU Search Authority",
+    category: "seo-search",
+    description: "Bottom-of-funnel pillar guides and comparison hubs generating 42+ organic enterprise demos per month.",
+    longDescription: "Mapped engineering and architecture search intent into technical workflow guides, file-format landing pages, and competitor comparison hubs that convert organic visitors into product demos.",
+    tags: ["BOFU Content SEO", "SaaS SEO", "Keyword Strategy"],
+    techStack: ["Ahrefs", "Google Search Console", "Google Analytics 4", "Schema.org", "Looker Studio"],
+    client: "Planora BIM Viewer",
+    year: 2026,
+    thumbnail: img("photo-1553877522-43269d4ea984"),
+    screenshots: [
+      img("photo-1553877522-43269d4ea984"),
+      img("photo-1542744173-8e7e53415bb0"),
+      img("photo-1611532736597-de2d4265fba3")
+    ],
+    liveUrl: "https://search.google.com/search-console",
+    challenge: "High-value technical keywords dominated by legacy desktop CAD vendors.",
+    solution: "Targeted underserved WebGL and cloud BIM review queries with deep technical documentation and schema markup."
+  },
+  // --- LOCAL & CONTENT SEO ---
   {
     slug: "dr-ankur-local-seo",
     title: "Dr. Ankur Local 3-Pack & Clinic Ranking",
-    category: "seo-search",
+    category: "b2b-outreach",
     description: "Local SEO overhaul, Google Business Profile optimization, and citation cleanup driving 180% booking growth.",
-    longDescription: "Elevated clinic visibility into the top 3 on Google Maps for all key local dental searches. Created hyper-local service pages and an automated post-treatment review collection process.",
+    longDescription: "Elevated clinic visibility into the top 3 on Google Maps for all key local dental searches. Created hyper-local service pages and a repeatable post-treatment review velocity workflow.",
     tags: ["Local SEO", "Google Business Profile", "Review Velocity"],
-    techStack: ["Google Business Profile", "BrightLocal", "Google Maps", "Schema.org", "WhatsApp Business"],
+    techStack: ["Google Business Profile", "BrightLocal", "Google Maps", "Schema.org", "Google Search Console"],
     client: "Dr. Ankur Dental Clinic",
     year: 2025,
     thumbnail: img("photo-1576091160399-112ba8d25d1d"),
@@ -696,18 +717,37 @@ export const PLACEHOLDER_PORTFOLIO: PortfolioProject[] = [
     ],
     liveUrl: "https://business.google.com",
     challenge: "Inconsistent directory listings and low Google Map visibility causing local patients to choose competitor clinics.",
-    solution: "Cleaned up 100% of NAP citations across local aggregators, optimized GBP categories with regular updates, and launched geo-targeted service campaigns."
+    solution: "Cleaned up 100% of NAP citations across local aggregators, optimized GBP categories, and launched geo-targeted treatment pages."
   },
-  // --- B2B OUTREACH & LEAD GEN ---
   {
-    slug: "digicomplish-linkedin-outreach",
-    title: "Digicomplish RPO LinkedIn Acquisition",
+    slug: "carewell-multi-location-seo",
+    title: "Carewell 12-Clinic Local SEO Rollout",
     category: "b2b-outreach",
-    description: "Sales Navigator precision outreach yielding a 29% connection acceptance rate and 18 executive meetings booked.",
-    longDescription: "Designed account-based LinkedIn outreach targeting VP of HR and Talent Acquisition heads across the UK and India. Personalized message angles focusing on offshore recruitment capacity and reduced cost-per-hire.",
-    tags: ["LinkedIn Outreach", "Sales Navigator", "B2B Sales"],
-    techStack: ["LinkedIn Sales Navigator", "Expandi", "Apollo.io", "HubSpot CRM", "Calendly"],
-    client: "Digicomplish",
+    description: "Clinic-by-clinic local SEO overhaul moving 12/12 healthcare locations onto Page 1 with +312% organic bookings.",
+    longDescription: "Audited every clinic location individually, built condition-specific landing pages with MedicalClinic schema, and implemented a unified review-generation and GBP update cadence.",
+    tags: ["Multi-Location SEO", "Healthcare SEO", "Local 3-Pack"],
+    techStack: ["Google Business Profile", "Screaming Frog", "BrightLocal", "Schema.org", "Google Analytics 4"],
+    client: "Carewell Clinics",
+    year: 2025,
+    thumbnail: img("photo-1519494026892-80bbd2d6fd0d"),
+    screenshots: [
+      img("photo-1519494026892-80bbd2d6fd0d"),
+      img("photo-1587854692152-cbe660dbde88"),
+      img("photo-1631217868264-e5b90bb7e133")
+    ],
+    liveUrl: "https://business.google.com",
+    challenge: "Patients were choosing competitors on search visibility alone despite Carewell's clinical reputation.",
+    solution: "Treated each of the 12 clinics as its own dedicated local SEO project, landing 12/12 locations on Page 1."
+  },
+  {
+    slug: "biogen-organics-content-seo",
+    title: "BioGen Organics Editorial & Snippet SEO",
+    category: "b2b-outreach",
+    description: "Ingredient glossary clusters and product FAQ schema winning 85+ featured snippets and +220% blog-to-cart traffic.",
+    longDescription: "Built a structured skincare ingredient glossary and dermatologist-reviewed editorial hub linking directly to high-margin product collections with clean internal anchor architecture.",
+    tags: ["Content SEO", "Featured Snippets", "D2C Organic"],
+    techStack: ["Semrush", "Ahrefs", "Google Search Console", "SurferSEO", "Schema.org"],
+    client: "BioGen Organics",
     year: 2026,
     thumbnail: img("photo-1552664730-d307ca884978"),
     screenshots: [
@@ -715,48 +755,8 @@ export const PLACEHOLDER_PORTFOLIO: PortfolioProject[] = [
       img("photo-1519389950473-47ba0277781c"),
       img("photo-1542744094-3a31f272c490")
     ],
-    liveUrl: "https://business.linkedin.com/sales-solutions",
-    challenge: "Low response rates from standard InMail and generic cold connection requests.",
-    solution: "Built hyper-specific boolean search prospect lists and conversational, value-first messaging sequences without aggressive sales pitches."
-  },
-  {
-    slug: "primrose-email-nurture",
-    title: "Primrose School $4K Tuition Re-Engagement",
-    category: "b2b-outreach",
-    description: "Segmented cold and nurture email sequences achieving a 48% open rate and 6 booked enrollment tours.",
-    longDescription: "Segmented past inactive family enquiries into tailored interest groups and executed a high-touch 6-part email nurture sequence featuring a limited-time $4,000 tuition grant offer from the school owner.",
-    tags: ["Email Marketing", "Parent Nurture", "Lead Reactivation"],
-    techStack: ["Mailchimp", "Google Workspace", "Instantly.ai", "NeverBounce", "HubSpot"],
-    client: "Primrose School of Rockland, MA",
-    year: 2025,
-    thumbnail: img("photo-1523050854058-8df90110c9f1"),
-    screenshots: [
-      img("photo-1523050854058-8df90110c9f1"),
-      img("photo-1503676260728-1c00da094a0b"),
-      img("photo-1580582932707-520aed937b7b")
-    ],
-    liveUrl: "https://mailchimp.com",
-    challenge: "Cold list of past parent enquiries that had stalled without scheduling an in-person school tour.",
-    solution: "Re-warmed sending domains, crafted personal founder-to-parent copy, and added single-click tour scheduling links."
-  },
-  {
-    slug: "netciples-it-pipeline",
-    title: "Netciples B2B IT Pipeline Outreach",
-    category: "b2b-outreach",
-    description: "A 12-week multi-touch LinkedIn and cold email campaign producing 31 verified enterprise IT sales leads.",
-    longDescription: "Orchestrated systematic multi-channel outreach to CTOs and IT Directors across the USA and Canada. Sent 180+ weekly tailored touches with automated lead logging in a shared pipeline dashboard.",
-    tags: ["Multi-Channel Outreach", "Enterprise Pipeline", "Cold Email"],
-    techStack: ["LinkedIn Sales Navigator", "Smartlead", "Apollo.io", "Google Sheets", "Notion CRM"],
-    client: "Netciples",
-    year: 2026,
-    thumbnail: img("photo-1553877522-43269d4ea984"),
-    screenshots: [
-      img("photo-1553877522-43269d4ea984"),
-      img("photo-1542744173-8e7e53415bb0"),
-      img("photo-1611532736597-de2d4265fba3")
-    ],
-    liveUrl: "https://www.smartlead.ai",
-    challenge: "Long enterprise IT sales cycles and difficulty getting responses from technical decision-makers.",
-    solution: "Deployed peer-to-peer technical consultation angles highlighting cloud infrastructure audits and SLA guarantees."
+    liveUrl: "https://search.google.com/search-console",
+    challenge: "Over-reliance on paid social with minimal non-brand organic discovery for skincare ingredients.",
+    solution: "Launched structured pillar-cluster content hubs and FAQ schema that captured 85+ featured snippets."
   }
 ];
